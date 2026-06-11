@@ -1,0 +1,58 @@
+{
+    "clock": {
+        "format": "{:%H:%M - %d/%m}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+    "custom/launcher": {
+        "format": "  ",
+        "on-click": "rofi -show drun",
+        "tooltip": false
+    },
+    "custom/media": {
+        "exec": "~/.config/waybar/waybar-media.sh",
+        "format": "{}",
+        "on-click": "playerctl play-pause",
+        "on-scroll-down": "playerctl previous",
+        "on-scroll-up": "playerctl next",
+        "return-type": "json"
+    },
+    "height": 30,
+    "hyprland/window": {
+        "format": "{title}",
+        "max-length": 40
+    },
+    "hyprland/workspaces": {
+        "active-only": false,
+        "all-outputs": true,
+        "disable-scroll": true
+    },
+    "layer": "top",
+    "modules-center": [
+        "hyprland/window"
+    ],
+    "modules-left": [
+        "hyprland/workspaces",
+        "network",
+        "tray"
+    ],
+    "modules-right": [
+        "custom/media",
+        "pulseaudio",
+        "clock",
+        "custom/launcher"
+    ], // Adicionado aqui
+    "network": {
+        "format-disconnected": "⚠ Desconectado",
+        "format-ethernet": "🖧  {ifname} ⇩ {bandwidthDownBits}",
+        "format-wifi": "  {essid} ({signalStrength}%) ⇩ {bandwidthDownBits}",
+        "interval": 2,
+        "tooltip-format": "Sinal: {signalStrength}%\nIP: {ipaddr}\nGateway: {gwaddr}\nVelocidade de Upload: ⇧ {bandwidthUpBits}"
+    },
+    "position": "top",
+    "pulseaudio": {
+        "format": "   {volume}%",
+        "format-muted": "   Muted",
+        "on-click": "pavucontrol"
+    },
+    "spacing": 4
+}

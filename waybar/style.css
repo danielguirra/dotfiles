@@ -1,0 +1,74 @@
+* {
+    /* Força o Waybar a usar a nova fonte que tem texto e ícones juntos */
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background-color: rgba(26, 27, 38, 0.85);
+    color: #ffffff;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    background-color: transparent;
+    color: #ffffff;
+}
+
+#workspaces button.active {
+    background-color: #7aa2f7;
+    color: #1a1b26;
+    border-radius: 4px;
+}
+
+#window,
+#clock,
+#battery,
+#pulseaudio,
+#custom-launcher {
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+#custom-launcher {
+    /* Adicionada a fonte de ícones e o peso correto para o launcher caso ele use ícone */
+    font-family: "Font Awesome 7 Free";
+    font-weight: 900;
+    color: #7aa2f7;
+    font-size: 16px;
+}
+
+#custom-media {
+    padding: 0 10px;
+    color: #a9b1d6;
+    background-color: rgba(41, 46, 66, 0.5);
+    border-radius: 4px;
+    margin: 3px 0;
+}
+
+#custom-media.playing {
+    color: #7aa2f7;
+}
+
+#custom-media.paused {
+    color: #565f89;
+}
+
+#network {
+    /* Usa a mesma fonte, sem necessidade de peso 900 */
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    background-color: #24283b;
+    color: #a9b1d6;
+    padding: 0 10px;
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+#network.disconnected {
+    background-color: #f7768e;
+    color: #1a1b26;
+}
